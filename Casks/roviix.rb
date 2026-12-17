@@ -1,6 +1,6 @@
 cask "roviix" do
-  version "0.4.3"
-  sha256 "5c88f404308957f45621d823d693a367e28f2308470bd71b97b71b5cefea12d3"
+  version "0.4.4"
+  sha256 "4f89ea7e782fd6631d420adb8062e666f1c58bb044ffc5f016bd7651135121a5"
 
   url "https://roviix.com/releases/download/v#{version}/Roviix-#{version}.dmg"
   name "Roviix"
